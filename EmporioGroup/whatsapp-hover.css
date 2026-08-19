@@ -1,0 +1,2 @@
+.whatsapp-float{flex-direction:row;align-items:center}.whatsapp-icon{order:1;flex:none}.whatsapp-label{order:2;display:block;white-space:nowrap;opacity:0;transform:translateX(-10px);transition:opacity .22s ease,transform .22s ease}.whatsapp-float:hover .whatsapp-label,.whatsapp-float:focus .whatsapp-label{opacity:1;transform:translateX(0)}.whatsapp-badge{z-index:3}
+@media(max-width:780px){.whatsapp-label{display:none}}
